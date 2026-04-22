@@ -1,0 +1,15 @@
+C:\Users\Alumnos\Documents\López Ortíz Bruno\SistemaGesionGimnasio\bin\Debug\net8.0\SistemaGesionGimnasio.exe
+C:\Users\Alumnos\Documents\López Ortíz Bruno\SistemaGesionGimnasio\bin\Debug\net8.0\SistemaGesionGimnasio.deps.json
+C:\Users\Alumnos\Documents\López Ortíz Bruno\SistemaGesionGimnasio\bin\Debug\net8.0\SistemaGesionGimnasio.runtimeconfig.json
+C:\Users\Alumnos\Documents\López Ortíz Bruno\SistemaGesionGimnasio\bin\Debug\net8.0\SistemaGesionGimnasio.dll
+C:\Users\Alumnos\Documents\López Ortíz Bruno\SistemaGesionGimnasio\bin\Debug\net8.0\SistemaGesionGimnasio.pdb
+C:\Users\Alumnos\Documents\López Ortíz Bruno\SistemaGesionGimnasio\obj\Debug\net8.0\SistemaGesionGimnasio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alumnos\Documents\López Ortíz Bruno\SistemaGesionGimnasio\obj\Debug\net8.0\SistemaGesionGimnasio.AssemblyInfoInputs.cache
+C:\Users\Alumnos\Documents\López Ortíz Bruno\SistemaGesionGimnasio\obj\Debug\net8.0\SistemaGesionGimnasio.AssemblyInfo.cs
+C:\Users\Alumnos\Documents\López Ortíz Bruno\SistemaGesionGimnasio\obj\Debug\net8.0\SistemaGesionGimnasio.csproj.CoreCompileInputs.cache
+C:\Users\Alumnos\Documents\López Ortíz Bruno\SistemaGesionGimnasio\obj\Debug\net8.0\SistemaGesionGimnasio.sourcelink.json
+C:\Users\Alumnos\Documents\López Ortíz Bruno\SistemaGesionGimnasio\obj\Debug\net8.0\SistemaGesionGimnasio.dll
+C:\Users\Alumnos\Documents\López Ortíz Bruno\SistemaGesionGimnasio\obj\Debug\net8.0\refint\SistemaGesionGimnasio.dll
+C:\Users\Alumnos\Documents\López Ortíz Bruno\SistemaGesionGimnasio\obj\Debug\net8.0\SistemaGesionGimnasio.pdb
+C:\Users\Alumnos\Documents\López Ortíz Bruno\SistemaGesionGimnasio\obj\Debug\net8.0\SistemaGesionGimnasio.genruntimeconfig.cache
+C:\Users\Alumnos\Documents\López Ortíz Bruno\SistemaGesionGimnasio\obj\Debug\net8.0\ref\SistemaGesionGimnasio.dll
